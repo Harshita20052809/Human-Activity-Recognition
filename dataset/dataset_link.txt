@@ -1,0 +1,11 @@
+MHEALTH Dataset
+
+This project uses the MHEALTH wearable sensor dataset.
+
+Kaggle (CSV version):
+https://www.kaggle.com/datasets/nirmalsankalana/mhealth-dataset-data-set-csv
+
+Original UCI Repository:
+https://archive.ics.uci.edu/dataset/319/mhealth+dataset
+
+Download the dataset and place the CSV file in the dataset folder before running the notebook.

@@ -1,0 +1,15 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large files
+mhealth_raw_data.csv
+human_activity_model.pkl
+robust_scaler.pkl
